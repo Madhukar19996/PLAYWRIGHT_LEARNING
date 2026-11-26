@@ -10,6 +10,10 @@
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.62.1",
-    "@types/node": "^26.4.1"
+    "@types/node": "^26.6.11"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "luxon": "^3.7.2"
   }
 }
